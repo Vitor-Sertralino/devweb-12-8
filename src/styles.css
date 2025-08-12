@@ -1,0 +1,46 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #3d3d3d;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+.formulario-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario img {
+    width: 300px;
+}
+
+.formulario input {
+    border: 1px #ba4e2e solid;
+    border-radius: .26rem;
+    margin-bottom: 1rem;
+    width: 600px;
+    padding: .75rem 0;
+}
+
+.botao {
+    color: white;
+    background-color: #ba4e2e;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: .5rem;
+    font-size: 1rem;
+    box-shadow: 2px 1px 4px rgba(0, 0, 0, 0.4);
+    font-weight: 500;
+    display: flex;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #a03e1e;
+}
